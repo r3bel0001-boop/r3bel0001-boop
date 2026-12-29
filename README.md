@@ -10,16 +10,12 @@
 
 </div>
 
-## 👋 whoami
+## 👋 About me
 
-```python
-class R3BEL:
-    name     = "Aryan Shukla"
-    role     = "Student"
-    pursuing = ["Data Science", "AI", "Machine Learning"]
-    learning = ["Python", "SQL"]
-    building = "AI projects"
-```
+Hi, I'm **Aryan Shukla**, a student pursuing **Data Science, AI and Machine Learning**.
+
+- 🤖 Building AI projects
+- 🌱 Learning Python and SQL
 
 ## 🧪 What I'm working with
 
