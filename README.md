@@ -2,7 +2,7 @@
 
 <img src="./assets/header.svg" alt="R3BEL - Aryan Shukla, Data Science, AI and ML" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=560&height=45&lines=Learning+data+science%2C+one+commit+at+a+time;Building+AI+projects;Python+%2B+SQL+in+progress" alt="Learning data science, building AI projects" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=560&height=45&lines=Learning+data+science+daily;Building+AI+projects;Python+%2B+SQL+in+progress" alt="Learning data science, building AI projects" />
 
 <a href="https://www.linkedin.com/in/aryan-shukla-forhire/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&labelColor=160B2E" alt="LinkedIn" /></a>
 <a href="mailto:r3bel0001@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-0E7490?style=flat-square&labelColor=160B2E" alt="Email" /></a>
